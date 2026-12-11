@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#140700">
+
+    <!-- ONLY THE IMAGE — fills EVERY pixel of the screen -->
+    <ImageView
+        android:id="@+id/ivSwamy"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/swamy" />
+
+    <!-- Invisible tap layer (tap anywhere = skip, no visible button!) -->
+    <View
+        android:id="@+id/tapLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

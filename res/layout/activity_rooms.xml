@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050510"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#0D0D2B"
+            android:padding="22dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🏨" android:textSize="52sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ROOMS &amp; STAY" android:textColor="#FFD700" android:textSize="24sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginTop="6dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TTD Guest Houses • Tirumala &amp; Tirupati"
+                android:textColor="#888899" android:textSize="12sp" android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- LIVE AVAILABILITY HERO -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp" app:cardCornerRadius="24dp"
+                app:cardElevation="14dp" app:cardBackgroundColor="#1A0A00">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="22dp" android:gravity="center">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="● LIVE" android:textColor="#FFFFFF" android:textSize="10sp"
+                        android:textStyle="bold" android:background="#8B0000"
+                        android:paddingStart="10dp" android:paddingEnd="10dp"
+                        android:paddingTop="3dp" android:paddingBottom="3dp" />
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Check Real-Time Room Availability"
+                        android:textColor="#FFD700" android:textSize="17sp" android:textStyle="bold"
+                        android:gravity="center" android:layout_marginTop="12dp" />
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Official TTD portal • Book up to 90 days ahead"
+                        android:textColor="#AA8866" android:textSize="12sp"
+                        android:gravity="center" android:layout_marginTop="4dp" />
+
+                    <Button android:id="@+id/btnLive"
+                        android:layout_width="match_parent" android:layout_height="56dp"
+                        android:layout_marginTop="16dp" android:text="🔍  CHECK AVAILABILITY NOW"
+                        android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"
+                        android:backgroundTint="#FF8C00" />
+
+                    <Button android:id="@+id/btnCro"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:layout_marginTop="8dp" android:text="📞  CALL CRO (Walk-in Rooms)"
+                        android:textColor="#FFD700" android:textSize="14sp" android:textStyle="bold"
+                        android:backgroundTint="#0D0D2B" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARDS ADDED BY JAVA -->
+            <LinearLayout
+                android:id="@+id/roomsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🙏 Om Namo Venkatesaya 🙏" android:textColor="#B8860B"
+            android:textSize="13sp" android:gravity="center" android:layout_marginBottom="30dp" />
+    </LinearLayout>
+</ScrollView>

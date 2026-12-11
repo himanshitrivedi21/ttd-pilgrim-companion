@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#050510" android:scrollbars="none">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center"
+            android:background="#0D0D2B" android:padding="22dp">
+            <TextView android:text="📅" android:textSize="46sp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="DARSHAN &amp; SEVAS"
+                android:textColor="#FFD700" android:textSize="22sp" android:textStyle="bold"
+                android:letterSpacing="0.12" android:layout_marginTop="6dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="All darshan types &amp; entry rules"
+                android:textColor="#888899" android:textSize="13sp" android:layout_marginTop="4dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="14dp">
+
+            <!-- SARVA DARSHAN -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🆓 SARVA DARSHAN (Free)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Completely free entry for all pilgrims.\n• Queue complex: Vaikuntam Q Complex-2.\n• Waiting time varies from 6 hours to 24+ hours depending on festival and weekend crowds."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- SPECIAL ENTRY -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="💳 ₹300 SPECIAL ENTRY DARSHAN"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Also known as Seeed Darshan / Quick Darshan.\n• Book online in advance via the official TTD website.\n• Estimated time inside queue: 1 to 3 hours.\n• Includes 2 free laddus."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- SSD TOKEN -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🎫 SSD TIME-SLOT TOKENS (Free)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Issued at physical counters in Tirupati (Bhudevi complex, Srinivasam, etc.).\n• Gives you a specific time slot so you don't have to wait in long lines all day.\n• Requires original Aadhaar card."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- DIVYA DARSHAN -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚶 DIVYA DARSHAN (Footpath Walkers)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• For pilgrims walking up Alipiri or Srivari Mettu footpaths.\n• Special token scanned at Gali Gopuram en route.\n• Faster darshan queue than normal Sarva Darshan."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:text="🙏 Om Namo Venkatesaya 🙏"
+                android:textColor="#B8860B" android:textSize="13sp" android:gravity="center"
+                android:layout_marginTop="14dp" android:layout_marginBottom="30dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

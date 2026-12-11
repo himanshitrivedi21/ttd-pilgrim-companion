@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050510"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#0D0D2B"
+            android:padding="22dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🏥" android:textSize="52sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="MEDICAL HELP" android:textColor="#FFD700" android:textSize="24sp"
+                android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginTop="6dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Free TTD healthcare • 24×7 • Tirumala &amp; Tirupati"
+                android:textColor="#888899" android:textSize="12sp" android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- EMERGENCY HERO -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp" app:cardCornerRadius="24dp"
+                app:cardElevation="16dp" app:cardBackgroundColor="#2A0000">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="20dp" android:gravity="center">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🚨 EMERGENCY? TAP TO CALL" android:textColor="#FFFFFF"
+                        android:textSize="16sp" android:textStyle="bold" android:letterSpacing="0.08" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="14dp">
+
+                        <Button android:id="@+id/btn108"
+                            android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1"
+                            android:layout_marginEnd="6dp" android:text="🚑\nAMBULANCE 108"
+                            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                            android:backgroundTint="#CC0000" />
+
+                        <Button android:id="@+id/btnAswini"
+                            android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1"
+                            android:layout_marginStart="6dp" android:text="🏥\nASWINI HOSPITAL"
+                            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                            android:backgroundTint="#FF8C00" />
+                    </LinearLayout>
+
+                    <Button android:id="@+id/btnNearest"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:layout_marginTop="8dp" android:text="📍  NEAREST HOSPITAL ON MAP"
+                        android:textColor="#FFD700" android:textSize="14sp" android:textStyle="bold"
+                        android:backgroundTint="#0D0D2B" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARDS ADDED BY JAVA -->
+            <LinearLayout
+                android:id="@+id/medicalContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🙏 Om Namo Venkatesaya 🙏" android:textColor="#B8860B"
+            android:textSize="13sp" android:gravity="center" android:layout_marginBottom="30dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#050510" android:scrollbars="none">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center"
+            android:background="#0D0D2B" android:padding="22dp">
+            <TextView android:text="🚌" android:textSize="46sp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="TRANSPORT &amp; TRAVEL"
+                android:textColor="#FFD700" android:textSize="22sp" android:textStyle="bold"
+                android:letterSpacing="0.12" android:layout_marginTop="6dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Buses, footpaths &amp; navigation"
+                android:textColor="#888899" android:textSize="13sp" android:layout_marginTop="4dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="14dp">
+
+            <!-- CARD 1: APSRTC BUSES -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚌 APSRTC BUSES (Tirupati ⇄ Tirumala)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Frequency: Every 2 minutes (24/7)\n• Fare: ~₹60 per person\n• Duration: 45 minutes up the Ghat road\n• Luggage counter available at bus stand."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <Button
+                        android:id="@+id/btnBusMap"
+                        android:layout_width="match_parent" android:layout_height="42dp"
+                        android:text="📍 Open Bus Stand in Google Maps"
+                        android:textColor="#050510" android:backgroundTint="#FFD700"
+                        android:textStyle="bold" android:textSize="12sp"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARD 2: ALIPIRI METTU FOOTPATH -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚶 ALIPIRI METTU (Walking Route)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Steps: 3,550 steps\n• Distance: 9 km\n• Time taken: 3 to 4 hours\n• Benefit: Get Divya Darshan token (faster queue).\n• Luggage scanning at Alipiri gate (free transport to Tirumala room)."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <Button
+                        android:id="@+id/btnAlipiriMap"
+                        android:layout_width="match_parent" android:layout_height="42dp"
+                        android:text="📍 Open Alipiri Gate in Google Maps"
+                        android:textColor="#050510" android:backgroundTint="#FFD700"
+                        android:textStyle="bold" android:textSize="12sp"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARD 3: SRIVARI METTU FOOTPATH -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚶 SRIVARI METTU (Shortest Route)"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Steps: 2,400 steps\n• Distance: 2.1 km (Steeper but shorter)\n• Time taken: 1.5 to 2 hours\n• Located 15 km from Tirupati town (buses available)."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <Button
+                        android:id="@+id/btnSrivariMap"
+                        android:layout_width="match_parent" android:layout_height="42dp"
+                        android:text="📍 Open Srivari Mettu in Google Maps"
+                        android:textColor="#050510" android:backgroundTint="#FFD700"
+                        android:textStyle="bold" android:textSize="12sp"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARD 4: TAXIS & CARS -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚖 TAXIS &amp; OWN VEHICLES"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Tirupati to Tirumala Taxi: ₹800 – ₹1,200\n• Shared Jeep/Car: ₹150 – ₹200 per seat\n• Ghat Road Timing: 24 hours open (Two-wheelers allowed 6 AM to 10 PM only).\n• Toll Checkpoint at Alipiri for own vehicles."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- CARD 5: FREE LOCAL BUSES -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🚌 FREE TIRUMALA LOCAL BUSES"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• TTD runs FREE buses inside Tirumala town.\n• Routes: Bus Stand ⇄ Papavinasam, Akasaganga, Silathoranam, and Japali.\n• Frequency: Every 30 minutes."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:text="🙏 Om Namo Venkatesaya 🙏"
+                android:textColor="#B8860B" android:textSize="13sp" android:gravity="center"
+                android:layout_marginTop="14dp" android:layout_marginBottom="30dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

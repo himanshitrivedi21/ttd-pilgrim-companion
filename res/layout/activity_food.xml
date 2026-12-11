@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#050510" android:scrollbars="none">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center"
+            android:background="#0D0D2B" android:padding="22dp">
+            <TextView android:text="🍽️" android:textSize="46sp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="FOOD &amp; PRASADAM"
+                android:textColor="#FFD700" android:textSize="22sp" android:textStyle="bold"
+                android:letterSpacing="0.12" android:layout_marginTop="6dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Annadanam, Laddu &amp; free refreshments"
+                android:textColor="#888899" android:textSize="13sp" android:layout_marginTop="4dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="14dp">
+
+            <!-- ANNADANAM -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🍛 SRI VENKATESWARA ANNADANAM"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• The world's largest free food scheme.\n• Serves hot, pure vegetarian meals to over 100,000 pilgrims daily.\n• Located near Vaikuntam Queue Complex &amp; Bus Stand."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <Button
+                        android:id="@+id/btnAnnadanamMap"
+                        android:layout_width="match_parent" android:layout_height="42dp"
+                        android:text="📍 Open Annadanam Complex in Google Maps"
+                        android:textColor="#050510" android:backgroundTint="#FFD700"
+                        android:textStyle="bold" android:textSize="12sp"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- LADDU -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="🍬 TIRUMALA LADDU PRASADAM"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• Collected at counters right after darshan exit.\n• 1 FREE laddu provided per darshan ticket.\n• Extra laddus available at ₹50 each at designated counters.\n• Protected with a GI tag (exclusive authentic recipe)."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- QUEUE SNACKS -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" app:cardCornerRadius="20dp"
+                app:cardElevation="8dp" app:cardBackgroundColor="#0D0D2B">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:text="☕ REFRESHMENTS IN QUEUE"
+                        android:textColor="#FFD700" android:textSize="16sp" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="#33FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+                    <TextView android:text="• TTD volunteers provide free milk, coffee, tea, buttermilk, biscuits, and upma inside the Vaikuntam queue compartments to keep pilgrims energized."
+                        android:textColor="#DDDDEE" android:textSize="13sp" android:lineSpacingExtra="3dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:text="🙏 Om Namo Venkatesaya 🙏"
+                android:textColor="#B8860B" android:textSize="13sp" android:gravity="center"
+                android:layout_marginTop="14dp" android:layout_marginBottom="30dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
