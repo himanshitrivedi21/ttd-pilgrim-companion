@@ -21,15 +21,6 @@ An offline-first Android app that helps pilgrims visiting Tirumala with queue in
 - **Min SDK / Target SDK:** API 24 / API 34
 - **Libraries and APIs:** AndroidX AppCompat, CardView, Material Components, TextToSpeech API, SharedPreferences, Android Intents (Maps and Dialler), HttpURLConnection
 
-## 📸 Screenshots
-
-| Home | Live Queue | Talk |
-|------|------------|------|
-| ![Home](screenshots/home.png) | ![Queue](screenshots/queue.png) | ![Talk](screenshots/talk.png) |
-
-| Medical | Transport | Settings |
-|---------|-----------|----------|
-| ![Medical](screenshots/medical.png) | ![Transport](screenshots/transport.png) | ![Settings](screenshots/settings.png) |
 
 ## ⚙️ How to Run
 
